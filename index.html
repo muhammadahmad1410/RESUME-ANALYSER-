@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Resume Matching System</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Client-side PDF & DOCX readers for GitHub Pages (no backend required) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js" defer></script>
+  <script src="trained_model.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-theme="light">
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#3b8cff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 6h18l8 8v8" />
+          <path d="M10 6v34h12" />
+          <path d="M28 6v8h8" />
+          <path d="M16 22h12M16 29h6" />
+          <circle cx="32" cy="33" r="7" />
+          <path d="M37 38l6 6" />
+        </svg>
+        <div>
+          <div class="brand-title">AI Resume Matching<br />System</div>
+          <div class="brand-subtitle">NLP-Powered &bull; Smarter Hiring</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" aria-label="Primary Navigation">
+        <button class="nav-btn" data-page="Dashboard">🏠 Dashboard</button>
+        <button class="nav-btn active" data-page="Analyzer">📄 Resume Analyzer</button>
+        <button class="nav-btn" data-page="Settings">⚙️ Settings</button>
+        <button class="nav-btn" data-page="History">🕘 Analysis History</button>
+        <button class="nav-btn" data-page="About">ℹ️ About</button>
+      </nav>
+
+      <div class="side-foot">
+        Built with <span class="heart">&#10084;</span> using HTML, CSS,<br />
+        JavaScript &amp; Client-Side NLP<br />
+        (GitHub Pages Ready)
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+        <div class="topbar-right">
+          <button class="theme-btn" id="themeToggle" title="Toggle Light/Dark theme">☀️</button>
+          <div class="user-chip">
+            <div class="avatar" id="userAvatar">MA</div>
+            <div class="user-name" id="userName">Muhammad Ahmad &#8964;</div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent">
+        <!-- ================= ANALYZER PAGE ================= -->
+        <section class="page-view active" id="page-Analyzer">
+          <div class="ph">
+            <div class="ph-icon">
+              <svg width="30" height="30" viewBox="0 0 48 48" fill="none" stroke="#2675ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 6h18l8 8v8" />
+                <path d="M10 6v34h12" />
+                <path d="M28 6v8h8" />
+                <path d="M16 22h12M16 29h6" />
+                <circle cx="32" cy="33" r="7" />
+                <path d="M37 38l6 6" />
+              </svg>
+            </div>
+            <div>
+              <h1 class="page-title">Resume Analyzer</h1>
+              <p class="page-subtitle">Upload a resume and job description to analyze the candidate's profile, skills and get ATS score with detailed insights.</p>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="upload-grid">
+              <div>
+                <div class="sec-title">1. Upload Resume</div>
+                <label class="dropzone" for="resumeInput" id="resumeDropzone">
+                  <input type="file" id="resumeInput" accept=".pdf,.docx,.txt" hidden />
+                  <div class="dz-title">Drag and drop file here</div>
+                  <div class="dz-sub">Limit 10MB per file &bull; PDF, DOCX, TXT</div>
+                  <span class="dz-btn">Browse files</span>
+                </label>
+                <div class="file-pill hidden" id="resumeFilePill"></div>
+              </div>
+
+              <div>
+                <div class="sec-title">2. Upload Job Description</div>
+                <label class="dropzone" for="jdInput" id="jdDropzone">
+                  <input type="file" id="jdInput" accept=".pdf,.docx,.txt" hidden />
+                  <div class="dz-title">Drag and drop file here</div>
+                  <div class="dz-sub">Limit 10MB per file &bull; PDF, DOCX, TXT</div>
+                  <span class="dz-btn">Browse files</span>
+                </label>
+                <div class="file-pill hidden" id="jdFilePill"></div>
+
+                <details class="expander" open>
+                  <summary>Or paste job description text</summary>
+                  <textarea id="jdTextarea" rows="5" placeholder="Paste the complete job description here..."></textarea>
+                </details>
+              </div>
+
+              <div class="action-col">
+                <button class="btn-primary" id="analyzeBtn">🔍 &nbsp;Analyze Resume</button>
+                <p class="act-note">AI will extract key information, match skills and calculate your ATS score directly in your browser.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="alert hidden" id="analyzerAlert"></div>
+
+          <details class="expander panel hidden" id="previewExpander">
+            <summary>📄 Preview extracted resume (contact details masked)</summary>
+            <pre class="preview" id="resumePreview"></pre>
+          </details>
+
+          <div id="resultsContainer" class="hidden"></div>
+        </section>
+
+        <!-- ================= DASHBOARD PAGE ================= -->
+        <section class="page-view" id="page-Dashboard">
+          <div class="ph">
+            <div class="ph-icon">📊</div>
+            <div>
+              <h1 class="page-title">Welcome to AI Resume Matching System 👋</h1>
+              <p class="page-subtitle">Analyze resumes against job descriptions and get AI-powered match, ATS and skill insights.</p>
+            </div>
+          </div>
+
+          <div class="hero">
+            <div class="hero-title">Find your perfect job match.</div>
+            <div class="hero-subtitle">Upload a resume and job description to calculate TF-IDF semantic similarity, ATS compatibility, matched skills and missing requirements.</div>
+          </div>
+
+          <div class="stats-grid" id="dashboardStats"></div>
+
+          <div class="dash-mid">
+            <div class="card">
+              <div class="card-title">📄 Resume Analyzer</div>
+              <div class="card-subtitle">Upload a resume and compare it with a target job description.</div>
+              <button class="btn-primary" id="openAnalyzerBtn">🔍 Open Resume Analyzer</button>
+            </div>
+            <div class="card" id="latestAnalysisCard"></div>
+          </div>
+
+          <div id="dashboardCharts"></div>
+        </section>
+
+        <!-- ================= HISTORY PAGE ================= -->
+        <section class="page-view" id="page-History">
+          <div class="ph">
+            <div class="ph-icon">🕘</div>
+            <div>
+              <h1 class="page-title">Analysis History</h1>
+              <p class="page-subtitle">Review your previous resume matching sessions (saved in browser localStorage).</p>
+            </div>
+          </div>
+          <div class="panel" id="historyContent"></div>
+        </section>
+
+        <!-- ================= SETTINGS PAGE ================= -->
+        <section class="page-view" id="page-Settings">
+          <div class="ph">
+            <div class="ph-icon">⚙️</div>
+            <div>
+              <h1 class="page-title">Settings</h1>
+              <p class="page-subtitle">Configure your Resume Matching experience.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-title">🎨 Appearance</div>
+            <div class="card-subtitle">Use the sun/moon button at the top right to switch between light and dark modes.</div>
+          </div>
+          <div class="card">
+            <div class="card-title">🔐 Privacy</div>
+            <div class="card-subtitle">100% client-side processing in your browser. Files never leave your device, and email/phone details are masked in previews.</div>
+          </div>
+          <div class="card">
+            <div class="card-title">🤖 NLP Engine</div>
+            <div class="card-subtitle">Trained on 60 Resumes &bull; Corpus TF-IDF (Unigrams + Bigrams) &bull; Ridge Regression ATS Scorer</div>
+          </div>
+          <div class="card">
+            <div class="card-title">🧮 ATS Score Formula</div>
+            <div class="card-subtitle">35% text similarity + 35% skills match + 15% experience match + 10% education match + 5% resume structure.</div>
+          </div>
+          <div class="alert warn">The ATS score is a heuristic compatibility estimate, not a score from a specific commercial ATS platform.</div>
+        </section>
+
+        <!-- ================= ABOUT PAGE ================= -->
+        <section class="page-view" id="page-About">
+          <div class="ph">
+            <div class="ph-icon">ℹ️</div>
+            <div>
+              <h1 class="page-title">About</h1>
+              <p class="page-subtitle">AI-powered resume matching built with client-side NLP.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-title">AI Resume Matching System</div>
+            <div class="card-subtitle">Compares a resume with a job description using TF-IDF cosine similarity, skill extraction, experience and education matching, then produces an ATS-style score with recommendations.</div>
+          </div>
+          <div class="card">
+            <div class="card-title">Tech stack</div>
+            <div class="card-subtitle">HTML5 &bull; CSS3 &bull; Vanilla JavaScript &bull; PDF.js &bull; Mammoth.js &bull; GitHub Pages Ready</div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        📄 AI Resume Matching System &bull; HTML &bull; CSS &bull; JavaScript &bull; Client-Side NLP
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

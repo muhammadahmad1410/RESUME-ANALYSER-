@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "tier_hint": "moderate",
+    "target_role": "Machine Learning Engineer",
+    "candidate_name": "Fatima Hussain",
+    "resume_text": "Fatima Hussain\nLocation: Karachi, Pakistan\nEmail: fatima.hussain1@example.com | Phone: +92 301 1013579\n\nSummary: Motivated candidate targeting Machine Learning Engineer roles with 3 years of hands-on experience.\nSkills: Machine Learning, Docker, Mysql, Postgresql, Seaborn, Tensorflow, Python, Flask\nExperience: 3 years working with Machine Learning, Docker, Mysql, Postgresql, Seaborn, Tensorflow, Python, Flask. Developed academic and freelance applications involving Machine Learning, Python, Tensorflow.\nEducation: Master of Science in Data Science",
+    "job_description": "We are hiring a Machine Learning Engineer with 4+ years of experience. Required skills: Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, Scikit-learn, SQL, Docker, AWS, and Git. A Master's degree in Computer Science or related field is required.",
+    "target_score": 47.9,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 2,
+    "tier_hint": "moderate",
+    "target_role": "Data Scientist",
+    "candidate_name": "Omar Javed",
+    "resume_text": "Omar Javed\nLocation: Islamabad, Pakistan\nEmail: omar.javed2@example.com | Phone: +92 302 1027158\n\nSummary: Motivated candidate targeting Data Scientist roles with 2 years of hands-on experience.\nSkills: Data Science, SQL, Flask, Power Bi, Matplotlib, Tensorflow, Pandas, Teamwork, Scikit-Learn, Data Analysis\nExperience: 2 years working with Data Science, SQL, Flask, Power Bi, Matplotlib, Tensorflow, Pandas, Teamwork, Scikit-Learn, Data Analysis. Developed academic and freelance applications involving Data Analysis, Matplotlib, Pandas.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Seeking a Data Scientist with 2+ years of experience in predictive modeling and analytics. Must know Python, Data Science, Data Analysis, Pandas, NumPy, Scikit-learn, NLP, SQL, Matplotlib, and Jupyter Notebook. Minimum qualification: Master's degree.",
+    "target_score": 52.2,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 3,
+    "tier_hint": "weak",
+    "target_role": "Backend Python Developer",
+    "candidate_name": "Hira Ahmad",
+    "resume_text": "Hira Ahmad\nLocation: Rawalpindi, Pakistan\nEmail: hira.ahmad3@example.com | Phone: +92 303 1040737\n\nSkills: Data Analysis, Data Science, Django, Power Bi, Excel, Jupyter Notebook, CSS\nBackground: 1 year exposure. Worked on general tasks with CSS, Data Science, Power Bi.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Looking for a Backend Python Developer with 5+ years of experience building scalable APIs. Key requirements: Python, FastAPI, Django, Flask, PostgreSQL, MySQL, REST API, Docker, Linux, and Git. Master's degree preferred.",
+    "target_score": 19.7,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 4,
+    "tier_hint": "strong",
+    "target_role": "Full Stack JavaScript Developer",
+    "candidate_name": "Hamza Hussain",
+    "resume_text": "Hamza Hussain\nLocation: Faisalabad, Pakistan\nEmail: hamza.hussain4@example.com | Phone: +92 304 1054316\n\nSummary: Motivated candidate targeting Full Stack JavaScript Developer roles with 4 years of hands-on experience.\nSkills: Tensorflow, Node.Js, HTML, Mongodb, Django, Javascript, Postgresql, Excel, Project Management, React, Git, Typescript, CSS, Rest Api\nExperience: 4 years working with Tensorflow, Node.Js, HTML, Mongodb, Django, Javascript, Postgresql, Excel, Project Management, React, Git, Typescript, CSS, Rest Api. Built production Full Stack JavaScript Developer systems using React, Mongodb, Typescript, Node.Js.\nEducation: Bachelor of Science in Computer Science\nProjects: Built production Full Stack JavaScript Developer systems using React, Mongodb, Typescript, Node.Js.\nCertification: Verified Specialist in Full Stack JavaScript Developer",
+    "job_description": "Hiring a Full Stack Developer with 2+ years of experience. Stack includes JavaScript, TypeScript, React, Node.js, HTML, CSS, MongoDB, PostgreSQL, REST API, and Git. Candidates should hold a Bachelor's degree.",
+    "target_score": 80.5,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 5,
+    "tier_hint": "strong",
+    "target_role": "NLP & AI Engineer",
+    "candidate_name": "Amna Javed",
+    "resume_text": "Amna Javed\nLocation: Dubai, UAE\nEmail: amna.javed5@example.com | Phone: +92 305 1067895\n\nSummary: Motivated candidate targeting NLP & AI Engineer roles with 4 years of hands-on experience.\nSkills: Python, Rest Api, Natural Language Processing, Excel, C#, NLP, Streamlit, Pytorch, Git, Scikit-Learn, Docker, Artificial Intelligence, Github, SQL\nExperience: 4 years working with Python, Rest Api, Natural Language Processing, Excel, C#, NLP, Streamlit, Pytorch, Git, Scikit-Learn, Docker, Artificial Intelligence, Github, SQL. Built production NLP & AI Engineer systems using Python, Streamlit, Docker, Rest Api.\nEducation: Master of Science in Data Science\nProjects: Built production NLP & AI Engineer systems using Python, Streamlit, Docker, Rest Api.\nCertification: Verified Specialist in NLP & AI Engineer",
+    "job_description": "Join our AI team as an NLP Engineer (3+ years experience). Skills needed: Python, NLP, Natural Language Processing, Artificial Intelligence, PyTorch, Scikit-learn, Streamlit, REST API, Docker, and GitHub. Requires a Master's degree.",
+    "target_score": 78.3,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 6,
+    "tier_hint": "moderate",
+    "target_role": "Data & BI Analyst",
+    "candidate_name": "Tariq Ahmad",
+    "resume_text": "Tariq Ahmad\nLocation: Lahore, Pakistan\nEmail: tariq.ahmad6@example.com | Phone: +92 306 1081474\n\nSummary: Motivated candidate targeting Data & BI Analyst roles with 5 years of hands-on experience.\nSkills: SQL, Communication, Power Bi, Tableau, Ci/Cd, Github, Excel\nExperience: 5 years working with SQL, Communication, Power Bi, Tableau, Ci/Cd, Github, Excel. Developed academic and freelance applications involving Excel, Tableau, Communication.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "We need a Data & BI Analyst with 5+ years of experience in reporting and dashboards. Required: SQL, Excel, Power BI, Tableau, Python, Pandas, Data Analysis, MySQL, Communication, and Problem Solving. Master's degree required.",
+    "target_score": 53.4,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 7,
+    "tier_hint": "weak",
+    "target_role": "Cloud & DevOps Engineer",
+    "candidate_name": "Ayesha Hussain",
+    "resume_text": "Ayesha Hussain\nLocation: Karachi, Pakistan\nEmail: ayesha.hussain7@example.com | Phone: +92 307 1095053\n\nSkills: Communication, Mongodb, Seaborn, Node.Js, Flask, Power Bi, Kubernetes, Linux, Rest Api\nBackground: 1 year exposure. Worked on general tasks with Node.Js, Rest Api, Mongodb.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Cloud & DevOps Engineer needed with 4+ years of experience automating cloud infrastructure. Skills: AWS, Azure, Docker, Kubernetes, Linux, CI/CD, Git, GitHub, Python, and Problem Solving. Bachelor's degree required.",
+    "target_score": 22.5,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 8,
+    "tier_hint": "weak",
+    "target_role": "Computer Vision Engineer",
+    "candidate_name": "Hassan Javed",
+    "resume_text": "Hassan Javed\nLocation: Islamabad, Pakistan\nEmail: hassan.javed8@example.com | Phone: +92 308 1108632\n\nSkills: C#, Postgresql, Pandas, Jupyter Notebook\nBackground: 0 year exposure. Worked on general tasks with C#, Jupyter Notebook, Pandas.\nEducation: Diploma in Software Engineering",
+    "job_description": "Computer Vision Engineer (5+ years experience) to build production vision pipelines. Required: Python, OpenCV, Deep Learning, TensorFlow, PyTorch, NumPy, Machine Learning, C++, Docker, and Git. Master's degree required.",
+    "target_score": 8.1,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 9,
+    "tier_hint": "moderate",
+    "target_role": "Machine Learning Engineer",
+    "candidate_name": "Sana Ahmad",
+    "resume_text": "Sana Ahmad\nLocation: Rawalpindi, Pakistan\nEmail: sana.ahmad9@example.com | Phone: +92 309 1122211\n\nSummary: Motivated candidate targeting Machine Learning Engineer roles with 3 years of hands-on experience.\nSkills: AWS, Tensorflow, Docker, Pytorch, Azure, Power Bi\nExperience: 3 years working with AWS, Tensorflow, Docker, Pytorch, Azure, Power Bi. Developed academic and freelance applications involving Pytorch, AWS, Tensorflow.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "We are hiring a Machine Learning Engineer with 3+ years of experience. Required skills: Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, Scikit-learn, SQL, Docker, AWS, and Git. A Bachelor's degree in Computer Science or related field is required.",
+    "target_score": 51.8,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 10,
+    "tier_hint": "strong",
+    "target_role": "Data Scientist",
+    "candidate_name": "Usman Hussain",
+    "resume_text": "Usman Hussain\nLocation: Faisalabad, Pakistan\nEmail: usman.hussain10@example.com | Phone: +92 300 1135790\n\nSummary: Motivated candidate targeting Data Scientist roles with 6 years of hands-on experience.\nSkills: Artificial Intelligence, Pandas, Jupyter Notebook, Docker, Scikit-Learn, NLP, Matplotlib, Data Analysis, SQL, Power Bi, Data Science, Python\nExperience: 6 years working with Artificial Intelligence, Pandas, Jupyter Notebook, Docker, Scikit-Learn, NLP, Matplotlib, Data Analysis, SQL, Power Bi, Data Science, Python. Built production Data Scientist systems using SQL, Pandas, NLP, Python.\nEducation: Bachelor of Science in Computer Science\nProjects: Built production Data Scientist systems using SQL, Pandas, NLP, Python.\nCertification: Verified Specialist in Data Scientist",
+    "job_description": "Seeking a Data Scientist with 3+ years of experience in predictive modeling and analytics. Must know Python, Data Science, Data Analysis, Pandas, NumPy, Scikit-learn, NLP, SQL, Matplotlib, and Jupyter Notebook. Minimum qualification: Bachelor's degree.",
+    "target_score": 75.7,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 11,
+    "tier_hint": "strong",
+    "target_role": "Backend Python Developer",
+    "candidate_name": "Noor Javed",
+    "resume_text": "Noor Javed\nLocation: Dubai, UAE\nEmail: noor.javed11@example.com | Phone: +92 301 1149369\n\nSummary: Motivated candidate targeting Backend Python Developer roles with 5 years of hands-on experience.\nSkills: Git, Fastapi, Mysql, Docker, Linux, Communication, Django, Flask, Python, Tableau, Rest Api, Opencv, SQL, Postgresql\nExperience: 5 years working with Git, Fastapi, Mysql, Docker, Linux, Communication, Django, Flask, Python, Tableau, Rest Api, Opencv, SQL, Postgresql. Built production Backend Python Developer systems using Fastapi, Django, Linux, Postgresql.\nEducation: Master of Science in Data Science\nProjects: Built production Backend Python Developer systems using Fastapi, Django, Linux, Postgresql.\nCertification: Verified Specialist in Backend Python Developer",
+    "job_description": "Looking for a Backend Python Developer with 3+ years of experience building scalable APIs. Key requirements: Python, FastAPI, Django, Flask, PostgreSQL, MySQL, REST API, Docker, Linux, and Git. Bachelor's degree preferred.",
+    "target_score": 77.2,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 12,
+    "tier_hint": "moderate",
+    "target_role": "Full Stack JavaScript Developer",
+    "candidate_name": "Daniyal Ahmad",
+    "resume_text": "Daniyal Ahmad\nLocation: Lahore, Pakistan\nEmail: daniyal.ahmad12@example.com | Phone: +92 302 1162948\n\nSummary: Motivated candidate targeting Full Stack JavaScript Developer roles with 1 years of hands-on experience.\nSkills: HTML, Typescript, NLP, Git, Flask, Mongodb, SQL, Postgresql, Matplotlib, Rest Api\nExperience: 1 years working with HTML, Typescript, NLP, Git, Flask, Mongodb, SQL, Postgresql, Matplotlib, Rest Api. Developed academic and freelance applications involving Git, Typescript, Rest Api.\nEducation: Master of Science in Data Science",
+    "job_description": "Hiring a Full Stack Developer with 2+ years of experience. Stack includes JavaScript, TypeScript, React, Node.js, HTML, CSS, MongoDB, PostgreSQL, REST API, and Git. Candidates should hold a Bachelor's degree.",
+    "target_score": 55.0,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 13,
+    "tier_hint": "moderate",
+    "target_role": "NLP & AI Engineer",
+    "candidate_name": "Sara Hussain",
+    "resume_text": "Sara Hussain\nLocation: Karachi, Pakistan\nEmail: sara.hussain13@example.com | Phone: +92 303 1176527\n\nSummary: Motivated candidate targeting NLP & AI Engineer roles with 1 years of hands-on experience.\nSkills: Natural Language Processing, Teamwork, Rest Api, Docker, Tensorflow, NLP, Node.Js, Scikit-Learn\nExperience: 1 years working with Natural Language Processing, Teamwork, Rest Api, Docker, Tensorflow, NLP, Node.Js, Scikit-Learn. Developed academic and freelance applications involving NLP, Rest Api, Natural Language Processing.\nEducation: Master of Science in Data Science",
+    "job_description": "Join our AI team as an NLP Engineer (2+ years experience). Skills needed: Python, NLP, Natural Language Processing, Artificial Intelligence, PyTorch, Scikit-learn, Streamlit, REST API, Docker, and GitHub. Requires a Bachelor's degree.",
+    "target_score": 47.1,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 14,
+    "tier_hint": "weak",
+    "target_role": "Data & BI Analyst",
+    "candidate_name": "Ali Javed",
+    "resume_text": "Ali Javed\nLocation: Islamabad, Pakistan\nEmail: ali.javed14@example.com | Phone: +92 304 1190106\n\nSkills: Github, Opencv, Leadership, Angular, Jupyter Notebook, Java\nBackground: 0 year exposure. Worked on general tasks with Angular, Jupyter Notebook, Github.\nEducation: Diploma in Software Engineering",
+    "job_description": "We need a Data & BI Analyst with 2+ years of experience in reporting and dashboards. Required: SQL, Excel, Power BI, Tableau, Python, Pandas, Data Analysis, MySQL, Communication, and Problem Solving. Bachelor's degree required.",
+    "target_score": 9.1,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 15,
+    "tier_hint": "moderate",
+    "target_role": "Cloud & DevOps Engineer",
+    "candidate_name": "Zainab Ahmad",
+    "resume_text": "Zainab Ahmad\nLocation: Rawalpindi, Pakistan\nEmail: zainab.ahmad15@example.com | Phone: +92 305 1203685\n\nSummary: Motivated candidate targeting Cloud & DevOps Engineer roles with 3 years of hands-on experience.\nSkills: Docker, AWS, Linux, NLP, Ci/Cd, Mysql, Flask\nExperience: 3 years working with Docker, AWS, Linux, NLP, Ci/Cd, Mysql, Flask. Developed academic and freelance applications involving Linux, Ci/Cd, AWS.\nEducation: Master of Science in Data Science",
+    "job_description": "Cloud & DevOps Engineer needed with 5+ years of experience automating cloud infrastructure. Skills: AWS, Azure, Docker, Kubernetes, Linux, CI/CD, Git, GitHub, Python, and Problem Solving. Bachelor's degree required.",
+    "target_score": 44.6,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 16,
+    "tier_hint": "weak",
+    "target_role": "Computer Vision Engineer",
+    "candidate_name": "Bilal Hussain",
+    "resume_text": "Bilal Hussain\nLocation: Faisalabad, Pakistan\nEmail: bilal.hussain16@example.com | Phone: +92 306 1217264\n\nSkills: Streamlit, Data Science, Postgresql, React, Seaborn, Fastapi\nBackground: 0 year exposure. Worked on general tasks with Streamlit, Fastapi, Data Science.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Computer Vision Engineer (5+ years experience) to build production vision pipelines. Required: Python, OpenCV, Deep Learning, TensorFlow, PyTorch, NumPy, Machine Learning, C++, Docker, and Git. Bachelor's degree required.",
+    "target_score": 15.7,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 17,
+    "tier_hint": "strong",
+    "target_role": "Machine Learning Engineer",
+    "candidate_name": "Mariam Javed",
+    "resume_text": "Mariam Javed\nLocation: Dubai, UAE\nEmail: mariam.javed17@example.com | Phone: +92 307 1230843\n\nSummary: Motivated candidate targeting Machine Learning Engineer roles with 3 years of hands-on experience.\nSkills: Git, Opencv, SQL, Pytorch, Javascript, Deep Learning, Pandas, Docker, Tensorflow, Python, Excel, Scikit-Learn\nExperience: 3 years working with Git, Opencv, SQL, Pytorch, Javascript, Deep Learning, Pandas, Docker, Tensorflow, Python, Excel, Scikit-Learn. Built production Machine Learning Engineer systems using Tensorflow, Docker, Scikit-Learn, Deep Learning.\nEducation: Master of Science in Data Science\nProjects: Built production Machine Learning Engineer systems using Tensorflow, Docker, Scikit-Learn, Deep Learning.\nCertification: Verified Specialist in Machine Learning Engineer",
+    "job_description": "We are hiring a Machine Learning Engineer with 3+ years of experience. Required skills: Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, Scikit-learn, SQL, Docker, AWS, and Git. A Bachelor's degree in Computer Science or related field is required.",
+    "target_score": 74.1,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 18,
+    "tier_hint": "moderate",
+    "target_role": "Data Scientist",
+    "candidate_name": "Saad Ahmad",
+    "resume_text": "Saad Ahmad\nLocation: Lahore, Pakistan\nEmail: saad.ahmad18@example.com | Phone: +92 308 1244422\n\nSummary: Motivated candidate targeting Data Scientist roles with 3 years of hands-on experience.\nSkills: C#, Python, Matplotlib, Docker, Numpy, NLP, Opencv\nExperience: 3 years working with C#, Python, Matplotlib, Docker, Numpy, NLP, Opencv. Developed academic and freelance applications involving Numpy, Python, NLP.\nEducation: Master of Science in Data Science",
+    "job_description": "Seeking a Data Scientist with 5+ years of experience in predictive modeling and analytics. Must know Python, Data Science, Data Analysis, Pandas, NumPy, Scikit-learn, NLP, SQL, Matplotlib, and Jupyter Notebook. Minimum qualification: Master's degree.",
+    "target_score": 47.4,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 19,
+    "tier_hint": "weak",
+    "target_role": "Backend Python Developer",
+    "candidate_name": "Khadija Hussain",
+    "resume_text": "Khadija Hussain\nLocation: Karachi, Pakistan\nEmail: khadija.hussain19@example.com | Phone: +92 309 1258001\n\nSkills: Matplotlib, Problem Solving, Machine Learning, Opencv, Postgresql, Node.Js\nBackground: 1 year exposure. Worked on general tasks with Machine Learning, Opencv, Matplotlib.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Looking for a Backend Python Developer with 5+ years of experience building scalable APIs. Key requirements: Python, FastAPI, Django, Flask, PostgreSQL, MySQL, REST API, Docker, Linux, and Git. Bachelor's degree preferred.",
+    "target_score": 18.7,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 20,
+    "tier_hint": "strong",
+    "target_role": "Full Stack JavaScript Developer",
+    "candidate_name": "Muhammad Javed",
+    "resume_text": "Muhammad Javed\nLocation: Islamabad, Pakistan\nEmail: muhammad.javed20@example.com | Phone: +92 300 1271580\n\nSummary: Motivated candidate targeting Full Stack JavaScript Developer roles with 7 years of hands-on experience.\nSkills: Rest Api, HTML, React, Mongodb, Typescript, CSS, Postgresql, Javascript, Teamwork, Git, Linux, Node.Js, Problem Solving\nExperience: 7 years working with Rest Api, HTML, React, Mongodb, Typescript, CSS, Postgresql, Javascript, Teamwork, Git, Linux, Node.Js, Problem Solving. Built production Full Stack JavaScript Developer systems using CSS, Postgresql, Rest Api, Node.Js.\nEducation: Master of Science in Data Science\nProjects: Built production Full Stack JavaScript Developer systems using CSS, Postgresql, Rest Api, Node.Js.\nCertification: Verified Specialist in Full Stack JavaScript Developer",
+    "job_description": "Hiring a Full Stack Developer with 5+ years of experience. Stack includes JavaScript, TypeScript, React, Node.js, HTML, CSS, MongoDB, PostgreSQL, REST API, and Git. Candidates should hold a Master's degree.",
+    "target_score": 79.3,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 21,
+    "tier_hint": "moderate",
+    "target_role": "NLP & AI Engineer",
+    "candidate_name": "Fatima Ahmad",
+    "resume_text": "Fatima Ahmad\nLocation: Rawalpindi, Pakistan\nEmail: fatima.ahmad21@example.com | Phone: +92 301 1285159\n\nSummary: Motivated candidate targeting NLP & AI Engineer roles with 4 years of hands-on experience.\nSkills: Mysql, Github, NLP, Project Management, Artificial Intelligence, Docker, Rest Api, Java, Scikit-Learn\nExperience: 4 years working with Mysql, Github, NLP, Project Management, Artificial Intelligence, Docker, Rest Api, Java, Scikit-Learn. Developed academic and freelance applications involving Rest Api, Artificial Intelligence, Scikit-Learn.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Join our AI team as an NLP Engineer (5+ years experience). Skills needed: Python, NLP, Natural Language Processing, Artificial Intelligence, PyTorch, Scikit-learn, Streamlit, REST API, Docker, and GitHub. Requires a Bachelor's degree.",
+    "target_score": 54.0,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 22,
+    "tier_hint": "strong",
+    "target_role": "Data & BI Analyst",
+    "candidate_name": "Omar Hussain",
+    "resume_text": "Omar Hussain\nLocation: Faisalabad, Pakistan\nEmail: omar.hussain22@example.com | Phone: +92 302 1298738\n\nSummary: Motivated candidate targeting Data & BI Analyst roles with 7 years of hands-on experience.\nSkills: SQL, Excel, Machine Learning, Communication, Data Analysis, Tableau, Mysql, Deep Learning, Jupyter Notebook, Pandas, Power Bi, Problem Solving, Python, AWS\nExperience: 7 years working with SQL, Excel, Machine Learning, Communication, Data Analysis, Tableau, Mysql, Deep Learning, Jupyter Notebook, Pandas, Power Bi, Problem Solving, Python, AWS. Built production Data & BI Analyst systems using Communication, Pandas, Mysql, Python.\nEducation: Master of Science in Data Science\nProjects: Built production Data & BI Analyst systems using Communication, Pandas, Mysql, Python.\nCertification: Verified Specialist in Data & BI Analyst",
+    "job_description": "We need a Data & BI Analyst with 5+ years of experience in reporting and dashboards. Required: SQL, Excel, Power BI, Tableau, Python, Pandas, Data Analysis, MySQL, Communication, and Problem Solving. Master's degree required.",
+    "target_score": 77.6,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 23,
+    "tier_hint": "weak",
+    "target_role": "Cloud & DevOps Engineer",
+    "candidate_name": "Hira Javed",
+    "resume_text": "Hira Javed\nLocation: Dubai, UAE\nEmail: hira.javed23@example.com | Phone: +92 303 1312317\n\nSkills: Matplotlib, Docker, Pandas, Rest Api, Data Analysis, Kubernetes\nBackground: 1 year exposure. Worked on general tasks with Pandas, Data Analysis, Rest Api.\nEducation: Diploma in Software Engineering",
+    "job_description": "Cloud & DevOps Engineer needed with 3+ years of experience automating cloud infrastructure. Skills: AWS, Azure, Docker, Kubernetes, Linux, CI/CD, Git, GitHub, Python, and Problem Solving. Bachelor's degree required.",
+    "target_score": 20.5,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 24,
+    "tier_hint": "moderate",
+    "target_role": "Computer Vision Engineer",
+    "candidate_name": "Hamza Ahmad",
+    "resume_text": "Hamza Ahmad\nLocation: Lahore, Pakistan\nEmail: hamza.ahmad24@example.com | Phone: +92 304 1325896\n\nSummary: Motivated candidate targeting Computer Vision Engineer roles with 4 years of hands-on experience.\nSkills: Linux, Data Science, Excel, Pytorch, C++, Leadership, Machine Learning, Flask, Numpy\nExperience: 4 years working with Linux, Data Science, Excel, Pytorch, C++, Leadership, Machine Learning, Flask, Numpy. Developed academic and freelance applications involving Numpy, Pytorch, Machine Learning.\nEducation: Master of Science in Data Science",
+    "job_description": "Computer Vision Engineer (5+ years experience) to build production vision pipelines. Required: Python, OpenCV, Deep Learning, TensorFlow, PyTorch, NumPy, Machine Learning, C++, Docker, and Git. Bachelor's degree required.",
+    "target_score": 46.8,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 25,
+    "tier_hint": "weak",
+    "target_role": "Machine Learning Engineer",
+    "candidate_name": "Amna Hussain",
+    "resume_text": "Amna Hussain\nLocation: Karachi, Pakistan\nEmail: amna.hussain25@example.com | Phone: +92 305 1339475\n\nSkills: HTML, Python, SQL, Kubernetes, Streamlit, Project Management\nBackground: 0 year exposure. Worked on general tasks with Project Management, Streamlit, HTML.\nEducation: Diploma in Software Engineering",
+    "job_description": "We are hiring a Machine Learning Engineer with 2+ years of experience. Required skills: Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, Scikit-learn, SQL, Docker, AWS, and Git. A Bachelor's degree in Computer Science or related field is required.",
+    "target_score": 14.7,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 26,
+    "tier_hint": "moderate",
+    "target_role": "Data Scientist",
+    "candidate_name": "Tariq Javed",
+    "resume_text": "Tariq Javed\nLocation: Islamabad, Pakistan\nEmail: tariq.javed26@example.com | Phone: +92 306 1353054\n\nSummary: Motivated candidate targeting Data Scientist roles with 2 years of hands-on experience.\nSkills: C++, Jupyter Notebook, Javascript, Excel, Python, Seaborn, NLP, Matplotlib, Flask, Numpy\nExperience: 2 years working with C++, Jupyter Notebook, Javascript, Excel, Python, Seaborn, NLP, Matplotlib, Flask, Numpy. Developed academic and freelance applications involving Numpy, NLP, Jupyter Notebook.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Seeking a Data Scientist with 4+ years of experience in predictive modeling and analytics. Must know Python, Data Science, Data Analysis, Pandas, NumPy, Scikit-learn, NLP, SQL, Matplotlib, and Jupyter Notebook. Minimum qualification: Bachelor's degree.",
+    "target_score": 48.6,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 27,
+    "tier_hint": "strong",
+    "target_role": "Backend Python Developer",
+    "candidate_name": "Ayesha Ahmad",
+    "resume_text": "Ayesha Ahmad\nLocation: Rawalpindi, Pakistan\nEmail: ayesha.ahmad27@example.com | Phone: +92 307 1366633\n\nSummary: Motivated candidate targeting Backend Python Developer roles with 5 years of hands-on experience.\nSkills: Postgresql, Docker, Rest Api, HTML, Flask, Django, Linux, Mysql, Mongodb, Fastapi, Tensorflow, Angular\nExperience: 5 years working with Postgresql, Docker, Rest Api, HTML, Flask, Django, Linux, Mysql, Mongodb, Fastapi, Tensorflow, Angular. Built production Backend Python Developer systems using Linux, Flask, Rest Api, Mysql.\nEducation: Master of Science in Data Science\nProjects: Built production Backend Python Developer systems using Linux, Flask, Rest Api, Mysql.\nCertification: Verified Specialist in Backend Python Developer",
+    "job_description": "Looking for a Backend Python Developer with 5+ years of experience building scalable APIs. Key requirements: Python, FastAPI, Django, Flask, PostgreSQL, MySQL, REST API, Docker, Linux, and Git. Master's degree preferred.",
+    "target_score": 75.2,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 28,
+    "tier_hint": "weak",
+    "target_role": "Full Stack JavaScript Developer",
+    "candidate_name": "Hassan Hussain",
+    "resume_text": "Hassan Hussain\nLocation: Faisalabad, Pakistan\nEmail: hassan.hussain28@example.com | Phone: +92 308 1380212\n\nSkills: Linux, Seaborn, AWS, Scikit-Learn, Excel, SQL\nBackground: 0 year exposure. Worked on general tasks with Excel, AWS, Seaborn.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Hiring a Full Stack Developer with 2+ years of experience. Stack includes JavaScript, TypeScript, React, Node.js, HTML, CSS, MongoDB, PostgreSQL, REST API, and Git. Candidates should hold a Master's degree.",
+    "target_score": 12.6,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 29,
+    "tier_hint": "moderate",
+    "target_role": "NLP & AI Engineer",
+    "candidate_name": "Sana Javed",
+    "resume_text": "Sana Javed\nLocation: Dubai, UAE\nEmail: sana.javed29@example.com | Phone: +92 309 1393791\n\nSummary: Motivated candidate targeting NLP & AI Engineer roles with 2 years of hands-on experience.\nSkills: Machine Learning, Pytorch, Github, Docker, SQL, Data Analysis, Communication, Flask, Artificial Intelligence\nExperience: 2 years working with Machine Learning, Pytorch, Github, Docker, SQL, Data Analysis, Communication, Flask, Artificial Intelligence. Developed academic and freelance applications involving Github, Pytorch, Docker.\nEducation: Master of Science in Data Science",
+    "job_description": "Join our AI team as an NLP Engineer (3+ years experience). Skills needed: Python, NLP, Natural Language Processing, Artificial Intelligence, PyTorch, Scikit-learn, Streamlit, REST API, Docker, and GitHub. Requires a Bachelor's degree.",
+    "target_score": 50.4,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 30,
+    "tier_hint": "weak",
+    "target_role": "Data & BI Analyst",
+    "candidate_name": "Usman Ahmad",
+    "resume_text": "Usman Ahmad\nLocation: Lahore, Pakistan\nEmail: usman.ahmad30@example.com | Phone: +92 300 1407370\n\nSkills: Leadership, Github, Tensorflow, Rest Api, Artificial Intelligence, Deep Learning, Tableau\nBackground: 0 year exposure. Worked on general tasks with Deep Learning, Tensorflow, Artificial Intelligence.\nEducation: Diploma in Software Engineering",
+    "job_description": "We need a Data & BI Analyst with 4+ years of experience in reporting and dashboards. Required: SQL, Excel, Power BI, Tableau, Python, Pandas, Data Analysis, MySQL, Communication, and Problem Solving. Bachelor's degree required.",
+    "target_score": 13.3,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 31,
+    "tier_hint": "strong",
+    "target_role": "Cloud & DevOps Engineer",
+    "candidate_name": "Noor Hussain",
+    "resume_text": "Noor Hussain\nLocation: Karachi, Pakistan\nEmail: noor.hussain31@example.com | Phone: +92 301 1420949\n\nSummary: Motivated candidate targeting Cloud & DevOps Engineer roles with 7 years of hands-on experience.\nSkills: Kubernetes, Linux, Python, Tableau, Github, Problem Solving, AWS, Seaborn, Docker, Ci/Cd, Excel, Azure, Git, Natural Language Processing\nExperience: 7 years working with Kubernetes, Linux, Python, Tableau, Github, Problem Solving, AWS, Seaborn, Docker, Ci/Cd, Excel, Azure, Git, Natural Language Processing. Built production Cloud & DevOps Engineer systems using Github, Problem Solving, AWS, Python.\nEducation: Master of Science in Data Science\nProjects: Built production Cloud & DevOps Engineer systems using Github, Problem Solving, AWS, Python.\nCertification: Verified Specialist in Cloud & DevOps Engineer",
+    "job_description": "Cloud & DevOps Engineer needed with 5+ years of experience automating cloud infrastructure. Skills: AWS, Azure, Docker, Kubernetes, Linux, CI/CD, Git, GitHub, Python, and Problem Solving. Master's degree required.",
+    "target_score": 78.5,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 32,
+    "tier_hint": "moderate",
+    "target_role": "Computer Vision Engineer",
+    "candidate_name": "Daniyal Javed",
+    "resume_text": "Daniyal Javed\nLocation: Islamabad, Pakistan\nEmail: daniyal.javed32@example.com | Phone: +92 302 1434528\n\nSummary: Motivated candidate targeting Computer Vision Engineer roles with 3 years of hands-on experience.\nSkills: Docker, Matplotlib, Python, Pytorch, Data Analysis, Flask, C++\nExperience: 3 years working with Docker, Matplotlib, Python, Pytorch, Data Analysis, Flask, C++. Developed academic and freelance applications involving C++, Pytorch, Docker.\nEducation: Master of Science in Data Science",
+    "job_description": "Computer Vision Engineer (3+ years experience) to build production vision pipelines. Required: Python, OpenCV, Deep Learning, TensorFlow, PyTorch, NumPy, Machine Learning, C++, Docker, and Git. Bachelor's degree required.",
+    "target_score": 48.6,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 33,
+    "tier_hint": "moderate",
+    "target_role": "Machine Learning Engineer",
+    "candidate_name": "Sara Ahmad",
+    "resume_text": "Sara Ahmad\nLocation: Rawalpindi, Pakistan\nEmail: sara.ahmad33@example.com | Phone: +92 303 1448107\n\nSummary: Motivated candidate targeting Machine Learning Engineer roles with 2 years of hands-on experience.\nSkills: Angular, Machine Learning, Github, Python, Docker, Deep Learning, Azure, AWS, Pandas\nExperience: 2 years working with Angular, Machine Learning, Github, Python, Docker, Deep Learning, Azure, AWS, Pandas. Developed academic and freelance applications involving Deep Learning, AWS, Machine Learning.\nEducation: Master of Science in Data Science",
+    "job_description": "We are hiring a Machine Learning Engineer with 2+ years of experience. Required skills: Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, Scikit-learn, SQL, Docker, AWS, and Git. A Master's degree in Computer Science or related field is required.",
+    "target_score": 53.4,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 34,
+    "tier_hint": "moderate",
+    "target_role": "Data Scientist",
+    "candidate_name": "Ali Hussain",
+    "resume_text": "Ali Hussain\nLocation: Faisalabad, Pakistan\nEmail: ali.hussain34@example.com | Phone: +92 304 1461686\n\nSummary: Motivated candidate targeting Data Scientist roles with 2 years of hands-on experience.\nSkills: Data Science, Pandas, Python, SQL, Numpy, Kubernetes, Streamlit, Jupyter Notebook, Rest Api\nExperience: 2 years working with Data Science, Pandas, Python, SQL, Numpy, Kubernetes, Streamlit, Jupyter Notebook, Rest Api. Developed academic and freelance applications involving Numpy, Data Science, Pandas.\nEducation: Master of Science in Data Science",
+    "job_description": "Seeking a Data Scientist with 3+ years of experience in predictive modeling and analytics. Must know Python, Data Science, Data Analysis, Pandas, NumPy, Scikit-learn, NLP, SQL, Matplotlib, and Jupyter Notebook. Minimum qualification: Bachelor's degree.",
+    "target_score": 53.0,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 35,
+    "tier_hint": "weak",
+    "target_role": "Backend Python Developer",
+    "candidate_name": "Zainab Javed",
+    "resume_text": "Zainab Javed\nLocation: Dubai, UAE\nEmail: zainab.javed35@example.com | Phone: +92 305 1475265\n\nSkills: Power Bi, Data Science, Node.Js, Angular, C#\nBackground: 0 year exposure. Worked on general tasks with Data Science, Node.Js, Power Bi.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Looking for a Backend Python Developer with 4+ years of experience building scalable APIs. Key requirements: Python, FastAPI, Django, Flask, PostgreSQL, MySQL, REST API, Docker, Linux, and Git. Master's degree preferred.",
+    "target_score": 9.3,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 36,
+    "tier_hint": "strong",
+    "target_role": "Full Stack JavaScript Developer",
+    "candidate_name": "Bilal Ahmad",
+    "resume_text": "Bilal Ahmad\nLocation: Lahore, Pakistan\nEmail: bilal.ahmad36@example.com | Phone: +92 306 1488844\n\nSummary: Motivated candidate targeting Full Stack JavaScript Developer roles with 4 years of hands-on experience.\nSkills: HTML, Javascript, Fastapi, Mongodb, CSS, Typescript, React, SQL, Postgresql, Node.Js, Rest Api, C#, Tensorflow, Git\nExperience: 4 years working with HTML, Javascript, Fastapi, Mongodb, CSS, Typescript, React, SQL, Postgresql, Node.Js, Rest Api, C#, Tensorflow, Git. Built production Full Stack JavaScript Developer systems using HTML, Postgresql, Typescript, CSS.\nEducation: Master of Science in Data Science\nProjects: Built production Full Stack JavaScript Developer systems using HTML, Postgresql, Typescript, CSS.\nCertification: Verified Specialist in Full Stack JavaScript Developer",
+    "job_description": "Hiring a Full Stack Developer with 3+ years of experience. Stack includes JavaScript, TypeScript, React, Node.js, HTML, CSS, MongoDB, PostgreSQL, REST API, and Git. Candidates should hold a Bachelor's degree.",
+    "target_score": 78.2,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 37,
+    "tier_hint": "moderate",
+    "target_role": "NLP & AI Engineer",
+    "candidate_name": "Mariam Hussain",
+    "resume_text": "Mariam Hussain\nLocation: Karachi, Pakistan\nEmail: mariam.hussain37@example.com | Phone: +92 307 1502423\n\nSummary: Motivated candidate targeting NLP & AI Engineer roles with 3 years of hands-on experience.\nSkills: Rest Api, Django, Streamlit, Pytorch, Scikit-Learn, Python, Tableau, Natural Language Processing\nExperience: 3 years working with Rest Api, Django, Streamlit, Pytorch, Scikit-Learn, Python, Tableau, Natural Language Processing. Developed academic and freelance applications involving Python, Scikit-Learn, Streamlit.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Join our AI team as an NLP Engineer (5+ years experience). Skills needed: Python, NLP, Natural Language Processing, Artificial Intelligence, PyTorch, Scikit-learn, Streamlit, REST API, Docker, and GitHub. Requires a Bachelor's degree.",
+    "target_score": 57.0,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 38,
+    "tier_hint": "weak",
+    "target_role": "Data & BI Analyst",
+    "candidate_name": "Saad Javed",
+    "resume_text": "Saad Javed\nLocation: Islamabad, Pakistan\nEmail: saad.javed38@example.com | Phone: +92 308 1516002\n\nSkills: Data Analysis, Tensorflow, Seaborn, Pytorch, AWS, Mysql\nBackground: 1 year exposure. Worked on general tasks with AWS, Pytorch, Seaborn.\nEducation: Diploma in Software Engineering",
+    "job_description": "We need a Data & BI Analyst with 4+ years of experience in reporting and dashboards. Required: SQL, Excel, Power BI, Tableau, Python, Pandas, Data Analysis, MySQL, Communication, and Problem Solving. Bachelor's degree required.",
+    "target_score": 19.6,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 39,
+    "tier_hint": "moderate",
+    "target_role": "Cloud & DevOps Engineer",
+    "candidate_name": "Khadija Ahmad",
+    "resume_text": "Khadija Ahmad\nLocation: Rawalpindi, Pakistan\nEmail: khadija.ahmad39@example.com | Phone: +92 309 1529581\n\nSummary: Motivated candidate targeting Cloud & DevOps Engineer roles with 4 years of hands-on experience.\nSkills: Pytorch, Jupyter Notebook, Data Science, Problem Solving, Github, Docker, AWS, Python, Postgresql\nExperience: 4 years working with Pytorch, Jupyter Notebook, Data Science, Problem Solving, Github, Docker, AWS, Python, Postgresql. Developed academic and freelance applications involving Python, AWS, Github.\nEducation: Master of Science in Data Science",
+    "job_description": "Cloud & DevOps Engineer needed with 4+ years of experience automating cloud infrastructure. Skills: AWS, Azure, Docker, Kubernetes, Linux, CI/CD, Git, GitHub, Python, and Problem Solving. Master's degree required.",
+    "target_score": 50.7,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 40,
+    "tier_hint": "weak",
+    "target_role": "Computer Vision Engineer",
+    "candidate_name": "Muhammad Hussain",
+    "resume_text": "Muhammad Hussain\nLocation: Faisalabad, Pakistan\nEmail: muhammad.hussain40@example.com | Phone: +92 300 1543160\n\nSkills: Linux, Data Analysis, Javascript, Docker, Mongodb, Azure\nBackground: 0 year exposure. Worked on general tasks with Data Analysis, Azure, Linux.\nEducation: Diploma in Software Engineering",
+    "job_description": "Computer Vision Engineer (2+ years experience) to build production vision pipelines. Required: Python, OpenCV, Deep Learning, TensorFlow, PyTorch, NumPy, Machine Learning, C++, Docker, and Git. Bachelor's degree required.",
+    "target_score": 14.6,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 41,
+    "tier_hint": "strong",
+    "target_role": "Machine Learning Engineer",
+    "candidate_name": "Fatima Javed",
+    "resume_text": "Fatima Javed\nLocation: Dubai, UAE\nEmail: fatima.javed41@example.com | Phone: +92 301 1556739\n\nSummary: Motivated candidate targeting Machine Learning Engineer roles with 3 years of hands-on experience.\nSkills: SQL, Scikit-Learn, Machine Learning, Kubernetes, Git, AWS, Pytorch, Deep Learning, Github, Fastapi, Tensorflow\nExperience: 3 years working with SQL, Scikit-Learn, Machine Learning, Kubernetes, Git, AWS, Pytorch, Deep Learning, Github, Fastapi, Tensorflow. Built production Machine Learning Engineer systems using AWS, Machine Learning, Deep Learning, Tensorflow.\nEducation: Master of Science in Data Science\nProjects: Built production Machine Learning Engineer systems using AWS, Machine Learning, Deep Learning, Tensorflow.\nCertification: Verified Specialist in Machine Learning Engineer",
+    "job_description": "We are hiring a Machine Learning Engineer with 2+ years of experience. Required skills: Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, Scikit-learn, SQL, Docker, AWS, and Git. A Bachelor's degree in Computer Science or related field is required.",
+    "target_score": 70.7,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 42,
+    "tier_hint": "weak",
+    "target_role": "Data Scientist",
+    "candidate_name": "Omar Ahmad",
+    "resume_text": "Omar Ahmad\nLocation: Lahore, Pakistan\nEmail: omar.ahmad42@example.com | Phone: +92 302 1570318\n\nSkills: Pytorch, Github, Numpy, Excel, Seaborn, SQL, Kubernetes\nBackground: 1 year exposure. Worked on general tasks with Kubernetes, Excel, Github.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Seeking a Data Scientist with 2+ years of experience in predictive modeling and analytics. Must know Python, Data Science, Data Analysis, Pandas, NumPy, Scikit-learn, NLP, SQL, Matplotlib, and Jupyter Notebook. Minimum qualification: Bachelor's degree.",
+    "target_score": 26.8,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 43,
+    "tier_hint": "weak",
+    "target_role": "Backend Python Developer",
+    "candidate_name": "Hira Hussain",
+    "resume_text": "Hira Hussain\nLocation: Karachi, Pakistan\nEmail: hira.hussain43@example.com | Phone: +92 303 1583897\n\nSkills: Kubernetes, CSS, Project Management, React, Pandas, Typescript, Rest Api, Github, Docker\nBackground: 0 year exposure. Worked on general tasks with Project Management, React, Kubernetes.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Looking for a Backend Python Developer with 2+ years of experience building scalable APIs. Key requirements: Python, FastAPI, Django, Flask, PostgreSQL, MySQL, REST API, Docker, Linux, and Git. Bachelor's degree preferred.",
+    "target_score": 18.7,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 44,
+    "tier_hint": "strong",
+    "target_role": "Full Stack JavaScript Developer",
+    "candidate_name": "Hamza Javed",
+    "resume_text": "Hamza Javed\nLocation: Islamabad, Pakistan\nEmail: hamza.javed44@example.com | Phone: +92 304 1597476\n\nSummary: Motivated candidate targeting Full Stack JavaScript Developer roles with 4 years of hands-on experience.\nSkills: React, Problem Solving, Rest Api, CSS, Typescript, HTML, Git, Postgresql, C++, NLP, Node.Js, Mongodb, SQL\nExperience: 4 years working with React, Problem Solving, Rest Api, CSS, Typescript, HTML, Git, Postgresql, C++, NLP, Node.Js, Mongodb, SQL. Built production Full Stack JavaScript Developer systems using CSS, Mongodb, Typescript, Rest Api.\nEducation: Bachelor of Science in Computer Science\nProjects: Built production Full Stack JavaScript Developer systems using CSS, Mongodb, Typescript, Rest Api.\nCertification: Verified Specialist in Full Stack JavaScript Developer",
+    "job_description": "Hiring a Full Stack Developer with 2+ years of experience. Stack includes JavaScript, TypeScript, React, Node.js, HTML, CSS, MongoDB, PostgreSQL, REST API, and Git. Candidates should hold a Bachelor's degree.",
+    "target_score": 76.2,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 45,
+    "tier_hint": "moderate",
+    "target_role": "NLP & AI Engineer",
+    "candidate_name": "Amna Ahmad",
+    "resume_text": "Amna Ahmad\nLocation: Rawalpindi, Pakistan\nEmail: amna.ahmad45@example.com | Phone: +92 305 1611055\n\nSummary: Motivated candidate targeting NLP & AI Engineer roles with 1 years of hands-on experience.\nSkills: Pytorch, Streamlit, Scikit-Learn, React, SQL, Tableau, Problem Solving, NLP, Natural Language Processing, CSS\nExperience: 1 years working with Pytorch, Streamlit, Scikit-Learn, React, SQL, Tableau, Problem Solving, NLP, Natural Language Processing, CSS. Developed academic and freelance applications involving Streamlit, Scikit-Learn, Natural Language Processing.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Join our AI team as an NLP Engineer (2+ years experience). Skills needed: Python, NLP, Natural Language Processing, Artificial Intelligence, PyTorch, Scikit-learn, Streamlit, REST API, Docker, and GitHub. Requires a Bachelor's degree.",
+    "target_score": 47.6,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 46,
+    "tier_hint": "moderate",
+    "target_role": "Data & BI Analyst",
+    "candidate_name": "Tariq Hussain",
+    "resume_text": "Tariq Hussain\nLocation: Faisalabad, Pakistan\nEmail: tariq.hussain46@example.com | Phone: +92 306 1624634\n\nSummary: Motivated candidate targeting Data & BI Analyst roles with 4 years of hands-on experience.\nSkills: Communication, Streamlit, Python, Excel, Problem Solving, Tableau, Deep Learning, Power Bi, Opencv, Teamwork\nExperience: 4 years working with Communication, Streamlit, Python, Excel, Problem Solving, Tableau, Deep Learning, Power Bi, Opencv, Teamwork. Developed academic and freelance applications involving Communication, Power Bi, Excel.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "We need a Data & BI Analyst with 5+ years of experience in reporting and dashboards. Required: SQL, Excel, Power BI, Tableau, Python, Pandas, Data Analysis, MySQL, Communication, and Problem Solving. Bachelor's degree required.",
+    "target_score": 52.9,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 47,
+    "tier_hint": "strong",
+    "target_role": "Cloud & DevOps Engineer",
+    "candidate_name": "Ayesha Javed",
+    "resume_text": "Ayesha Javed\nLocation: Dubai, UAE\nEmail: ayesha.javed47@example.com | Phone: +92 307 1638213\n\nSummary: Motivated candidate targeting Cloud & DevOps Engineer roles with 6 years of hands-on experience.\nSkills: Github, Python, Kubernetes, Angular, AWS, Problem Solving, Docker, Azure, Ci/Cd, Git, Linux, Teamwork\nExperience: 6 years working with Github, Python, Kubernetes, Angular, AWS, Problem Solving, Docker, Azure, Ci/Cd, Git, Linux, Teamwork. Built production Cloud & DevOps Engineer systems using Git, Linux, AWS, Python.\nEducation: Bachelor of Science in Computer Science\nProjects: Built production Cloud & DevOps Engineer systems using Git, Linux, AWS, Python.\nCertification: Verified Specialist in Cloud & DevOps Engineer",
+    "job_description": "Cloud & DevOps Engineer needed with 4+ years of experience automating cloud infrastructure. Skills: AWS, Azure, Docker, Kubernetes, Linux, CI/CD, Git, GitHub, Python, and Problem Solving. Bachelor's degree required.",
+    "target_score": 78.1,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 48,
+    "tier_hint": "moderate",
+    "target_role": "Computer Vision Engineer",
+    "candidate_name": "Hassan Ahmad",
+    "resume_text": "Hassan Ahmad\nLocation: Lahore, Pakistan\nEmail: hassan.ahmad48@example.com | Phone: +92 308 1651792\n\nSummary: Motivated candidate targeting Computer Vision Engineer roles with 3 years of hands-on experience.\nSkills: Tensorflow, Git, React, Data Science, Machine Learning, Deep Learning, Ci/Cd, Rest Api, Pytorch\nExperience: 3 years working with Tensorflow, Git, React, Data Science, Machine Learning, Deep Learning, Ci/Cd, Rest Api, Pytorch. Developed academic and freelance applications involving Deep Learning, Tensorflow, Git.\nEducation: Master of Science in Data Science",
+    "job_description": "Computer Vision Engineer (4+ years experience) to build production vision pipelines. Required: Python, OpenCV, Deep Learning, TensorFlow, PyTorch, NumPy, Machine Learning, C++, Docker, and Git. Master's degree required.",
+    "target_score": 52.0,
+    "target_category": "Moderate Match"
+  },
+  {
+    "id": 49,
+    "tier_hint": "weak",
+    "target_role": "Machine Learning Engineer",
+    "candidate_name": "Sana Hussain",
+    "resume_text": "Sana Hussain\nLocation: Karachi, Pakistan\nEmail: sana.hussain49@example.com | Phone: +92 309 1665371\n\nSkills: Mongodb, Matplotlib, Artificial Intelligence, Machine Learning, Excel, Teamwork, Kubernetes, Java\nBackground: 1 year exposure. Worked on general tasks with Java, Artificial Intelligence, Excel.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "We are hiring a Machine Learning Engineer with 5+ years of experience. Required skills: Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, Scikit-learn, SQL, Docker, AWS, and Git. A Master's degree in Computer Science or related field is required.",
+    "target_score": 20.2,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 50,
+    "tier_hint": "weak",
+    "target_role": "Data Scientist",
+    "candidate_name": "Usman Javed",
+    "resume_text": "Usman Javed\nLocation: Islamabad, Pakistan\nEmail: usman.javed50@example.com | Phone: +92 300 1678950\n\nSkills: Project Management, Mongodb, HTML, Communication, Typescript, Azure, Natural Language Processing\nBackground: 1 year exposure. Worked on general tasks with Natural Language Processing, Azure, Mongodb.\nEducation: Diploma in Software Engineering",
+    "job_description": "Seeking a Data Scientist with 3+ years of experience in predictive modeling and analytics. Must know Python, Data Science, Data Analysis, Pandas, NumPy, Scikit-learn, NLP, SQL, Matplotlib, and Jupyter Notebook. Minimum qualification: Master's degree.",
+    "target_score": 12.8,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 51,
+    "tier_hint": "strong",
+    "target_role": "Backend Python Developer",
+    "candidate_name": "Noor Ahmad",
+    "resume_text": "Noor Ahmad\nLocation: Rawalpindi, Pakistan\nEmail: noor.ahmad51@example.com | Phone: +92 301 1692529\n\nSummary: Motivated candidate targeting Backend Python Developer roles with 7 years of hands-on experience.\nSkills: Mysql, Rest Api, Linux, Postgresql, Django, Deep Learning, Git, Fastapi, Scikit-Learn, Docker, Python, Flask\nExperience: 7 years working with Mysql, Rest Api, Linux, Postgresql, Django, Deep Learning, Git, Fastapi, Scikit-Learn, Docker, Python, Flask. Built production Backend Python Developer systems using Git, Docker, Django, Flask.\nEducation: Master of Science in Data Science\nProjects: Built production Backend Python Developer systems using Git, Docker, Django, Flask.\nCertification: Verified Specialist in Backend Python Developer",
+    "job_description": "Looking for a Backend Python Developer with 4+ years of experience building scalable APIs. Key requirements: Python, FastAPI, Django, Flask, PostgreSQL, MySQL, REST API, Docker, Linux, and Git. Master's degree preferred.",
+    "target_score": 79.1,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 52,
+    "tier_hint": "weak",
+    "target_role": "Full Stack JavaScript Developer",
+    "candidate_name": "Daniyal Hussain",
+    "resume_text": "Daniyal Hussain\nLocation: Faisalabad, Pakistan\nEmail: daniyal.hussain52@example.com | Phone: +92 302 1706108\n\nSkills: Flask, C#, NLP, Scikit-Learn\nBackground: 0 year exposure. Worked on general tasks with C#, Scikit-Learn, NLP.\nEducation: Diploma in Software Engineering",
+    "job_description": "Hiring a Full Stack Developer with 2+ years of experience. Stack includes JavaScript, TypeScript, React, Node.js, HTML, CSS, MongoDB, PostgreSQL, REST API, and Git. Candidates should hold a Master's degree.",
+    "target_score": 9.4,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 53,
+    "tier_hint": "strong",
+    "target_role": "NLP & AI Engineer",
+    "candidate_name": "Sara Javed",
+    "resume_text": "Sara Javed\nLocation: Dubai, UAE\nEmail: sara.javed53@example.com | Phone: +92 303 1719687\n\nSummary: Motivated candidate targeting NLP & AI Engineer roles with 3 years of hands-on experience.\nSkills: NLP, Mongodb, Javascript, Natural Language Processing, Github, Pytorch, Python, Rest Api, Streamlit, Scikit-Learn\nExperience: 3 years working with NLP, Mongodb, Javascript, Natural Language Processing, Github, Pytorch, Python, Rest Api, Streamlit, Scikit-Learn. Built production NLP & AI Engineer systems using Rest Api, Python, Pytorch, Scikit-Learn.\nEducation: Master of Science in Data Science\nProjects: Built production NLP & AI Engineer systems using Rest Api, Python, Pytorch, Scikit-Learn.\nCertification: Verified Specialist in NLP & AI Engineer",
+    "job_description": "Join our AI team as an NLP Engineer (3+ years experience). Skills needed: Python, NLP, Natural Language Processing, Artificial Intelligence, PyTorch, Scikit-learn, Streamlit, REST API, Docker, and GitHub. Requires a Bachelor's degree.",
+    "target_score": 72.4,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 54,
+    "tier_hint": "strong",
+    "target_role": "Data & BI Analyst",
+    "candidate_name": "Ali Ahmad",
+    "resume_text": "Ali Ahmad\nLocation: Lahore, Pakistan\nEmail: ali.ahmad54@example.com | Phone: +92 304 1733266\n\nSummary: Motivated candidate targeting Data & BI Analyst roles with 4 years of hands-on experience.\nSkills: Data Analysis, Pandas, Problem Solving, Leadership, SQL, Python, Tableau, Power Bi, Typescript, Mysql\nExperience: 4 years working with Data Analysis, Pandas, Problem Solving, Leadership, SQL, Python, Tableau, Power Bi, Typescript, Mysql. Built production Data & BI Analyst systems using Mysql, Problem Solving, Pandas, Python.\nEducation: Master of Science in Data Science\nProjects: Built production Data & BI Analyst systems using Mysql, Problem Solving, Pandas, Python.\nCertification: Verified Specialist in Data & BI Analyst",
+    "job_description": "We need a Data & BI Analyst with 2+ years of experience in reporting and dashboards. Required: SQL, Excel, Power BI, Tableau, Python, Pandas, Data Analysis, MySQL, Communication, and Problem Solving. Master's degree required.",
+    "target_score": 74.9,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 55,
+    "tier_hint": "strong",
+    "target_role": "Cloud & DevOps Engineer",
+    "candidate_name": "Zainab Hussain",
+    "resume_text": "Zainab Hussain\nLocation: Karachi, Pakistan\nEmail: zainab.hussain55@example.com | Phone: +92 305 1746845\n\nSummary: Motivated candidate targeting Cloud & DevOps Engineer roles with 2 years of hands-on experience.\nSkills: Problem Solving, Python, Linux, Azure, Git, Docker, Jupyter Notebook, Ci/Cd, Github, Kubernetes, Numpy, Communication\nExperience: 2 years working with Problem Solving, Python, Linux, Azure, Git, Docker, Jupyter Notebook, Ci/Cd, Github, Kubernetes, Numpy, Communication. Built production Cloud & DevOps Engineer systems using Problem Solving, Docker, Azure, Github.\nEducation: Bachelor of Science in Computer Science\nProjects: Built production Cloud & DevOps Engineer systems using Problem Solving, Docker, Azure, Github.\nCertification: Verified Specialist in Cloud & DevOps Engineer",
+    "job_description": "Cloud & DevOps Engineer needed with 2+ years of experience automating cloud infrastructure. Skills: AWS, Azure, Docker, Kubernetes, Linux, CI/CD, Git, GitHub, Python, and Problem Solving. Bachelor's degree required.",
+    "target_score": 75.0,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 56,
+    "tier_hint": "strong",
+    "target_role": "Computer Vision Engineer",
+    "candidate_name": "Bilal Javed",
+    "resume_text": "Bilal Javed\nLocation: Islamabad, Pakistan\nEmail: bilal.javed56@example.com | Phone: +92 306 1760424\n\nSummary: Motivated candidate targeting Computer Vision Engineer roles with 5 years of hands-on experience.\nSkills: Opencv, Machine Learning, Deep Learning, AWS, C++, Mysql, Pytorch, Docker, Numpy, SQL, Git\nExperience: 5 years working with Opencv, Machine Learning, Deep Learning, AWS, C++, Mysql, Pytorch, Docker, Numpy, SQL, Git. Built production Computer Vision Engineer systems using Numpy, Machine Learning, Git, C++.\nEducation: Master of Science in Data Science\nProjects: Built production Computer Vision Engineer systems using Numpy, Machine Learning, Git, C++.\nCertification: Verified Specialist in Computer Vision Engineer",
+    "job_description": "Computer Vision Engineer (5+ years experience) to build production vision pipelines. Required: Python, OpenCV, Deep Learning, TensorFlow, PyTorch, NumPy, Machine Learning, C++, Docker, and Git. Master's degree required.",
+    "target_score": 75.5,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 57,
+    "tier_hint": "weak",
+    "target_role": "Machine Learning Engineer",
+    "candidate_name": "Mariam Ahmad",
+    "resume_text": "Mariam Ahmad\nLocation: Rawalpindi, Pakistan\nEmail: mariam.ahmad57@example.com | Phone: +92 307 1774003\n\nSkills: Ci/Cd, Scikit-Learn, CSS, Django, Tableau, Pytorch\nBackground: 1 year exposure. Worked on general tasks with Tableau, Ci/Cd, Django.\nEducation: Diploma in Software Engineering",
+    "job_description": "We are hiring a Machine Learning Engineer with 2+ years of experience. Required skills: Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, Scikit-learn, SQL, Docker, AWS, and Git. A Bachelor's degree in Computer Science or related field is required.",
+    "target_score": 24.2,
+    "target_category": "Weak Match"
+  },
+  {
+    "id": 58,
+    "tier_hint": "strong",
+    "target_role": "Data Scientist",
+    "candidate_name": "Saad Hussain",
+    "resume_text": "Saad Hussain\nLocation: Faisalabad, Pakistan\nEmail: saad.hussain58@example.com | Phone: +92 308 1787582\n\nSummary: Motivated candidate targeting Data Scientist roles with 4 years of hands-on experience.\nSkills: Scikit-Learn, Data Science, NLP, Java, Data Analysis, SQL, Pandas, Numpy, Angular, Jupyter Notebook, Seaborn, Python, Matplotlib\nExperience: 4 years working with Scikit-Learn, Data Science, NLP, Java, Data Analysis, SQL, Pandas, Numpy, Angular, Jupyter Notebook, Seaborn, Python, Matplotlib. Built production Data Scientist systems using Jupyter Notebook, Matplotlib, Python, Numpy.\nEducation: Master of Science in Data Science\nProjects: Built production Data Scientist systems using Jupyter Notebook, Matplotlib, Python, Numpy.\nCertification: Verified Specialist in Data Scientist",
+    "job_description": "Seeking a Data Scientist with 3+ years of experience in predictive modeling and analytics. Must know Python, Data Science, Data Analysis, Pandas, NumPy, Scikit-learn, NLP, SQL, Matplotlib, and Jupyter Notebook. Minimum qualification: Bachelor's degree.",
+    "target_score": 79.1,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 59,
+    "tier_hint": "strong",
+    "target_role": "Backend Python Developer",
+    "candidate_name": "Khadija Javed",
+    "resume_text": "Khadija Javed\nLocation: Dubai, UAE\nEmail: khadija.javed59@example.com | Phone: +92 309 1801161\n\nSummary: Motivated candidate targeting Backend Python Developer roles with 7 years of hands-on experience.\nSkills: Django, Streamlit, Kubernetes, Rest Api, Python, Linux, Jupyter Notebook, Postgresql, Fastapi, Flask, Git, Docker\nExperience: 7 years working with Django, Streamlit, Kubernetes, Rest Api, Python, Linux, Jupyter Notebook, Postgresql, Fastapi, Flask, Git, Docker. Built production Backend Python Developer systems using Linux, Fastapi, Python, Git.\nEducation: Master of Science in Data Science\nProjects: Built production Backend Python Developer systems using Linux, Fastapi, Python, Git.\nCertification: Verified Specialist in Backend Python Developer",
+    "job_description": "Looking for a Backend Python Developer with 4+ years of experience building scalable APIs. Key requirements: Python, FastAPI, Django, Flask, PostgreSQL, MySQL, REST API, Docker, Linux, and Git. Master's degree preferred.",
+    "target_score": 71.7,
+    "target_category": "Strong Match"
+  },
+  {
+    "id": 60,
+    "tier_hint": "weak",
+    "target_role": "Full Stack JavaScript Developer",
+    "candidate_name": "Muhammad Ahmad",
+    "resume_text": "Muhammad Ahmad\nLocation: Lahore, Pakistan\nEmail: muhammad.ahmad60@example.com | Phone: +92 300 1814740\n\nSkills: Flask, Python, Pandas, Git, Data Science\nBackground: 1 year exposure. Worked on general tasks with Python, Data Science, Pandas.\nEducation: Bachelor of Science in Computer Science",
+    "job_description": "Hiring a Full Stack Developer with 2+ years of experience. Stack includes JavaScript, TypeScript, React, Node.js, HTML, CSS, MongoDB, PostgreSQL, REST API, and Git. Candidates should hold a Bachelor's degree.",
+    "target_score": 21.0,
+    "target_category": "Weak Match"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "dataset_size": 60,
+  "cv_folds": 5,
+  "vocab_size": 1200,
+  "cv_mae": 1.302,
+  "cv_rmse": 1.546,
+  "cv_r2": 0.9961,
+  "cv_category_accuracy_pct": 100.0,
+  "feature_names": [
+    "tfidf_sim",
+    "keyword_score",
+    "exp_score",
+    "edu_score",
+    "formatting_score"
+  ],
+  "weights": [
+    0.209315,
+    0.293485,
+    0.118207,
+    0.070129,
+    0.266733
+  ],
+  "intercept": -2.078054
+}
